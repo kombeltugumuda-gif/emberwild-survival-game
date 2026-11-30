@@ -1,3 +1,9 @@
+// Emberwild — my entry for the make.fun bounty best-survival-game-20261130-2200:
+// a top-down 2D survival game where you gather wood and food, keep a campfire
+// alive through the night, and fend off wolves until dawn breaks. main.ts is
+// the entrypoint that hands the game in: it copies game/ and screenshots/
+// beside this file into /output and writes dossier.json via buildDossier.
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
